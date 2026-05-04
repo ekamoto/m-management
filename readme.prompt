@@ -1,0 +1,20 @@
+PLAN FIRST.
+
+Crie uma feature de login seguindo:
+- docs/agent-rules.md
+- docs/architecture.md
+- docs/coding-standards.md
+- docs/api-patterns.md
+- docs/testing-rules.md
+
+Inclua testes para:
+- component
+- hook
+- service
+
+-----------------------------------
+APPLY.
+
+Implemente tudo.
+Execute build, lint, typecheck e testes.
+Corrija automaticamente até tudo passar.
